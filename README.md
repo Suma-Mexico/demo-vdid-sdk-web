@@ -1,19 +1,19 @@
-# DEMO VDID-SDK-WEB
+# Demo de vdid-sdk-web
 
-Este proyecto te permitira interactuar con el funcionamiento de nuestra librería vdid-sdk-web. Asi podras realizar pruebas y analizar el funcionamiento de nuestro SDK de prueba de vida.
+Este proyecto permite probar el SDK web de prueba de vida de SUMA México y observar cómo se comporta en el navegador.
 
 ## Documentación
 
-Visualiza la documentación del paquete npm [Aquí](https://www.npmjs.com/package/vdid-sdk-web)
+- Consulta el [paquete vdid-sdk-web en npm](https://www.npmjs.com/package/vdid-sdk-web) para revisar cómo se integra la librería.
+- Consulta [VeriDocID](https://www.sumamexico.com/veridocid) para ver cómo combinar la prueba de vida con la verificación de documentos y la comparación facial.
 
-## Ejecutarlo
+## Ejecución local
 
-Una vez que descargues el proyecto, en el directorio del proyecto, debe hacer lo siguiente:
+Desde el directorio del proyecto, instala las dependencias e inicia el servidor de desarrollo.
 
-### `npm install`
+```sh
+npm install
+npm run dev
+```
 
-Instale las dependecias del proyecto.
-
-### `npm run dev`
-
-Ejecute el programa en modo desarrollador y abra el siguiente link [http://localhost:3000](http://localhost:3000) para ver en el navegador.
+Abre [localhost:3000](http://localhost:3000) en el navegador.
